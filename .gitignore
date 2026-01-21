@@ -1,0 +1,31 @@
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# ===== Build folders =====
+Debug/
+Release/
+x64/
+x86/
+
+# ===== CMake / intermediate =====
+CMakeFiles/
+CMakeCache.txt
+out/
+
+# ===== Generated binaries =====
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+
+# ===== Logs =====
+*.log
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
